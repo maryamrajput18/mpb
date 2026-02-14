@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Deposit | MPB Bank</title>
+
+  <style>
+    body{
+      margin:0;
+      font-family:"Segoe UI",sans-serif;
+      background:linear-gradient(to right,#020617,#1e293b);
+      color:white;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      height:100vh;
+    }
+
+    .box{
+      background:#0f172a;
+      padding:45px;
+      width:420px;
+      border-radius:20px;
+      box-shadow:0 0 25px black;
+      text-align:center;
+    }
+
+    h2{
+      color:#38bdf8;
+      margin-bottom:15px;
+    }
+
+    input{
+      width:100%;
+      padding:14px;
+      margin:15px 0;
+      border:none;
+      border-radius:12px;
+      background:#1e293b;
+      color:white;
+      font-size:16px;
+    }
+
+    button{
+      width:100%;
+      padding:14px;
+      border:none;
+      border-radius:14px;
+      background:#38bdf8;
+      font-weight:bold;
+      cursor:pointer;
+      transition:0.3s;
+    }
+
+    button:hover{
+      background:#0ea5e9;
+      transform:scale(1.03);
+    }
+
+    a{
+      display:block;
+      margin-top:18px;
+      color:#94a3b8;
+      text-decoration:none;
+    }
+
+    a:hover{
+      color:#38bdf8;
+    }
+
+  </style>
+</head>
+
+<body>
+
+<div class="box">
+  <h2>💰 Deposit Money</h2>
+
+  <form method="POST">
+    <input type="number" name="amount" placeholder="Enter amount (Rs)" required>
+    <button type="submit">Deposit Now</button>
+  </form>
+
+  <a href="{{ url_for('dashboard') }}">⬅ Back to Dashboard</a>
+</div>
+
+</body>
+</html>

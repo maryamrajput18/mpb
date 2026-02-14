@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Withdraw | MPB Bank</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:"Segoe UI",sans-serif;
+    }
+
+    body{
+      height:100vh;
+      background:linear-gradient(to right,#020617,#1e293b);
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      color:white;
+    }
+
+    .withdraw-box{
+      width:450px;
+      background:#0f172a;
+      padding:45px;
+      border-radius:22px;
+      box-shadow:0 0 30px rgba(0,0,0,0.8);
+      text-align:center;
+      animation:fadeIn 0.8s ease;
+    }
+
+    @keyframes fadeIn{
+      from{opacity:0;transform:translateY(30px);}
+      to{opacity:1;transform:translateY(0);}
+    }
+
+    /* Hero Icon */
+    .hero-icon{
+      font-size:55px;
+      color:#f87171;
+      margin-bottom:15px;
+    }
+
+    h2{
+      font-size:32px;
+      color:#38bdf8;
+      margin-bottom:10px;
+    }
+
+    p{
+      color:#94a3b8;
+      font-size:15px;
+      margin-bottom:25px;
+    }
+
+    input{
+      width:100%;
+      padding:14px;
+      border:none;
+      border-radius:14px;
+      outline:none;
+      background:#1e293b;
+      color:white;
+      font-size:16px;
+      margin-bottom:20px;
+      transition:0.3s;
+    }
+
+    input:focus{
+      border:2px solid #38bdf8;
+      box-shadow:0 0 10px rgba(56,189,248,0.4);
+    }
+
+    button{
+      width:100%;
+      padding:14px;
+      border:none;
+      border-radius:14px;
+      background:#f87171;
+      color:white;
+      font-size:16px;
+      font-weight:bold;
+      cursor:pointer;
+      transition:0.3s;
+    }
+
+    button:hover{
+      background:#ef4444;
+      transform:scale(1.04);
+      box-shadow:0 0 15px rgba(239,68,68,0.5);
+    }
+
+    a{
+      display:inline-block;
+      margin-top:20px;
+      text-decoration:none;
+      color:#94a3b8;
+      font-size:14px;
+      transition:0.3s;
+    }
+
+    a:hover{
+      color:#38bdf8;
+      transform:translateX(-5px);
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <div class="withdraw-box">
+
+    <!-- Hero Section -->
+    <div class="hero-icon">
+      <i class="fa-solid fa-money-bill-transfer"></i>
+    </div>
+
+    <h2>Withdraw Money</h2>
+    <p>Securely withdraw funds from your MPB account 💸</p>
+
+    <!-- Withdraw Form -->
+    <form method="POST">
+      <input type="number" name="amount" placeholder="Enter amount (Rs)" required>
+
+      <button type="submit">
+        <i class="fa-solid fa-arrow-up-right-from-square"></i>
+        Withdraw Now
+      </button>
+    </form>
+
+    <!-- Back Link -->
+    <a href="/dashboard">
+      ⬅ Back to Dashboard
+    </a>
+
+  </div>
+
+</body>
+</html>

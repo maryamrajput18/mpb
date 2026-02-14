@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Dashboard | MPB Bank</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <style>
+    body{
+      margin:0;
+      font-family:"Segoe UI",sans-serif;
+      background:#020617;
+      color:white;
+    }
+
+    header{
+      background:#0f172a;
+      padding:20px 50px;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      box-shadow:0 0 15px black;
+    }
+
+    header h2{
+      color:#38bdf8;
+      font-size:26px;
+    }
+
+    header a{
+      color:#f87171;
+      text-decoration:none;
+      font-weight:bold;
+    }
+
+    .container{
+      padding:40px 60px;
+    }
+
+    .welcome{
+      font-size:22px;
+      margin-bottom:30px;
+      color:#cbd5e1;
+    }
+
+    .cards{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:20px;
+    }
+
+    .card{
+      background:#0f172a;
+      padding:25px;
+      border-radius:18px;
+      box-shadow:0 0 20px rgba(0,0,0,0.7);
+      transition:0.3s;
+    }
+
+    .card:hover{
+      transform:translateY(-8px);
+      border:1px solid #38bdf8;
+    }
+
+    .card h3{
+      color:#38bdf8;
+      margin-bottom:10px;
+    }
+
+    .card p{
+      color:#94a3b8;
+      font-size:15px;
+    }
+
+    .actions{
+      margin-top:40px;
+      display:flex;
+      gap:15px;
+      flex-wrap:wrap;
+    }
+
+    .btn{
+      padding:14px 20px;
+      border:none;
+      border-radius:14px;
+      cursor:pointer;
+      font-weight:bold;
+      background:#38bdf8;
+      color:black;
+      transition:0.3s;
+      text-decoration:none;
+    }
+
+    .btn:hover{
+      background:#0ea5e9;
+      transform:scale(1.05);
+    }
+
+    footer{
+      margin-top:60px;
+      padding:20px;
+      text-align:center;
+      background:#0f172a;
+      color:#64748b;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h2><i class="fa-solid fa-building-columns"></i> MPB Bank</h2>
+  <a href="{{ url_for('logout') }}">Logout</a>
+</header>
+
+<div class="container">
+
+  <div class="welcome">
+    Welcome back, <b>{{ user_name }}</b> 👋
+  </div>
+
+  <!-- Cards -->
+  <div class="cards">
+
+    <div class="card">
+      <h3>💰 Account Balance</h3>
+      <p style="font-size:22px;color:#22c55e;">
+  Rs {{ balance }}
+</p>
+
+    </div>
+
+<a href="deposit" style="text-decoration: none; color: inherit;">
+  <div class="card">
+    <!-- Card Content Here -->
+    <h3>Deposit</h3>
+  </div>
+</a>
+
+
+<a href="withdraw" style="text-decoration: none; color: inherit;">
+  <div class="card">
+    <!-- Card Content Here -->
+    <h3>Withdrawt</h3>
+  </div>
+</a>
+
+   <a href="history" style="text-decoration: none; color: inherit;">
+  <div class="card">
+    <!-- Card Content Here -->
+    <h3>History</h3>
+  </div>
+</a>
+     <!-- <div class="card">
+      <h3>📜 Transactions</h3>
+      <p>View complete history of your banking activity.</p>
+    </div> -->
+
+  </div>
+
+  <!-- Action Buttons -->
+  <div class="actions">
+    <a href="{{ url_for('deposit') }}" class="btn">Deposit</a>
+    <a href="{{ url_for('withdraw') }}" class="btn">Withdraw</a>
+    <a href="{{ url_for('history') }}" class="btn"> History </a>
+    <a href="{{ url_for('dashboard') }}" class="btn"> Dashboard </a>
+
+   
+  </div>
+
+</div>
+
+<footer>
+  © 2026 MPB Bank | Created by Maryam Rajput 💙
+</footer>
+
+</body>
+</html>
